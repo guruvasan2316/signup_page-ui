@@ -1,0 +1,90 @@
+.container{
+    background-color:white;
+    width: 600px;
+    height: 800px;
+    border-radius: 10px;
+    margin-left: 400px;
+}
+.top{
+    color: rgb(18, 16, 16);
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    font-size: 30px;
+}
+.inside{
+    color: rgb(20, 16, 16);
+    display: block;
+    padding: 3px 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+
+}
+.gen{
+    color: rgb(18, 10, 10);
+    
+    padding: 3px 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+
+    
+}
+.insidE{
+    color: rgb(19, 12, 12);
+    display: block;
+    padding: 3px 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+
+}
+select{
+    background-color: transparent;
+    outline: none;
+    padding: 10px 15px;
+    color: rgb(7, 6, 6);
+    border: none;
+    border-bottom: 2px solid rgb(22, 14, 14);
+    margin-left: 100px;
+    width: 350px;
+
+
+}
+input{
+
+    background-color: transparent;
+    outline: none;
+    padding: 10px 5px;
+    color: rgb(12, 7, 7);
+    border: none;
+    border-bottom: 2px solid grey;
+    margin-left: 100px;
+    width: 350px;
+
+}
+label{
+    margin-left: 100px;
+    padding-top: 20px;
+}
+.btn{
+    background-color: rgb(31, 55, 179);
+    border-radius: 30px;
+    padding: 15px 10px;
+    margin-top: 20px;
+    color: black;
+    width: 330px;
+    margin-left: 125px;
+    font-size: 20px;
+}
+.lnk{
+    color: white;
+    margin-top: 15px;
+    margin-left: 225px;
+}
+body {
+    background-image:url('ing.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+
+}
